@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products – Onyx Sneakers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="shortcut icon" type="image/icon" href="img/Logo.png" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top onyx-navbar">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="index.html">ONYX SNEAKERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="collection.html">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="article.html">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item ms-lg-2"><a href="products.html" class="btn btn-gold btn-sm px-3">Shop Now</a></li>
+        <li class="nav-item">
+          <a href="#" class="nav-link position-relative" id="cartIcon">
+            <i class="bi bi-bag fs-5"></i>
+            <span class="badge bg-gold cart-badge" id="cartCount">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container position-relative z-1">
+    <p class="section-eyebrow">Browse</p>
+    <h1 class="section-title"><span class="gold-text">All</span> Products</h1>
+    <nav aria-label="breadcrumb" class="mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Products</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- ALERT PROMO -->
+<div class="container mt-4">
+  <div class="alert alert-gold d-flex align-items-center gap-3" role="alert">
+    <i class="bi bi-lightning-charge-fill gold-text fs-5"></i>
+    <div><strong class="gold-text">Flash Sale!</strong> Dapatkan diskon 20% untuk semua produk Nike hingga akhir bulan. Gunakan kode: <strong>ONYX20</strong></div>
+    <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+  </div>
+</div>
+
+<div class="container py-4">
+  <div class="row g-4">
+
+    <!-- FILTER SIDEBAR -->
+    <div class="col-lg-3">
+      <div class="filter-sidebar">
+        <p class="filter-title">Filter by Brand</p>
+        <div class="mb-3">
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="fNike" checked>
+            <label class="form-check-label" for="fNike">Nike <span class="text-secondary small">(42)</span></label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="fAdidas" checked>
+            <label class="form-check-label" for="fAdidas">Adidas <span class="text-secondary small">(38)</span></label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="fJordan" checked>
+            <label class="form-check-label" for="fConverse">Converse <span class="text-secondary small">(25)</span></label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="fNB" checked>
+            <label class="form-check-label" for="fNB">New Balance <span class="text-secondary small">(20)</span></label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="fPuma">
+            <label class="form-check-label" for="fPuma">Puma <span class="text-secondary small">(15)</span></label>
+          </div>
+        </div>
+
+        <p class="filter-title">Price Range</p>
+        <div class="mb-3">
+          <input type="range" class="form-range range-slider" min="500000" max="10000000" step="100000" value="5000000" id="priceRange" oninput="updatePriceLabel(this.value)">
+          <div class="d-flex justify-content-between">
+            <small class="text-secondary">Rp 500.000</small>
+            <small class="gold-text" id="priceLabel">Rp 10.000.000</small>
+          </div>
+        </div>
+
+        <p class="filter-title">Size</p>
+        <div class="d-flex flex-wrap gap-2 mb-3" id="sidebarSizes">
+          <button class="size-btn" onclick="selectSize(this)">39</button>
+          <button class="size-btn" onclick="selectSize(this)">40</button>
+          <button class="size-btn active" onclick="selectSize(this)">41</button>
+          <button class="size-btn" onclick="selectSize(this)">42</button>
+          <button class="size-btn" onclick="selectSize(this)">43</button>
+          <button class="size-btn" onclick="selectSize(this)">44</button>
+        </div>
+
+        <p class="filter-title">Category</p>
+        <ul class="list-group list-group-onyx mb-3">
+          <li class="list-group-item d-flex justify-content-between active">Running <span class="badge badge-onyx ms-auto">32</span></li>
+          <li class="list-group-item d-flex justify-content-between">Basketball <span class="badge badge-onyx ms-auto">18</span></li>
+          <li class="list-group-item d-flex justify-content-between">Lifestyle <span class="badge badge-onyx ms-auto">45</span></li>
+          <li class="list-group-item d-flex justify-content-between">Skate <span class="badge badge-onyx ms-auto">12</span></li>
+          <li class="list-group-item d-flex justify-content-between">Training <span class="badge badge-onyx ms-auto">22</span></li>
+        </ul>
+
+        <button class="btn btn-gold w-100">Apply Filters</button>
+        <button class="btn btn-outline-gold w-100 mt-2" onclick="resetFilters()">Reset</button>
+      </div>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="col-lg-9">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+        <p class="text-secondary mb-0">Menampilkan <strong class="gold-text">152</strong> produk</p>
+        <div class="d-flex gap-2 align-items-center">
+          <label class="text-secondary small me-1">Sort:</label>
+          <div class="dropdown">
+            <button class="btn btn-outline-gold btn-sm dropdown-toggle" type="button" id="sortDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-arrow-down-up me-1"></i><span id="sortLabel">Terbaru</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end" aria-labelledby="sortDropdown">
+              <li><h6 class="dropdown-header">Urutkan Produk</h6></li>
+              <li><a class="dropdown-item active" href="#" onclick="sortProducts('Terbaru');return false;"><i class="bi bi-clock me-2"></i>Terbaru</a></li>
+              <li><a class="dropdown-item" href="#" onclick="sortProducts('Harga: Rendah ke Tinggi');return false;"><i class="bi bi-sort-numeric-down me-2"></i>Harga: Rendah ke Tinggi</a></li>
+              <li><a class="dropdown-item" href="#" onclick="sortProducts('Harga: Tinggi ke Rendah');return false;"><i class="bi bi-sort-numeric-up me-2"></i>Harga: Tinggi ke Rendah</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#" onclick="sortProducts('Paling Populer');return false;"><i class="bi bi-fire me-2"></i>Paling Populer</a></li>
+              <li><a class="dropdown-item" href="#" onclick="sortProducts('Rating Tertinggi');return false;"><i class="bi bi-star-fill me-2"></i>Rating Tertinggi</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid diisi JS -->
+      <div class="row g-4" id="allProductsGrid"></div>
+
+      <!-- Pagination diisi JS -->
+      <nav aria-label="Product pagination" class="mt-5">
+        <ul class="pagination justify-content-center" id="paginationEl"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal fade" id="productModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered product-detail-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title gold-text" style="font-family:'Cormorant Garamond',serif">Quick View</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-md-5">
+            <img src="" alt="" class="img-fluid rounded-onyx modal-product-img" style="width:100%;object-fit:cover;aspect-ratio:1;"/>
+          </div>
+          <div class="col-md-7">
+            <p class="product-brand modal-product-brand"></p>
+            <h3 class="modal-product-name" style="font-family:'Cormorant Garamond',serif;color:var(--white)"></h3>
+            <div class="star-rating d-flex gap-1 mb-3 align-items-center" id="modalStarRating"></div>
+            <h4 class="gold-text mb-3 modal-product-price"></h4>
+            <p class="modal-product-desc" style="color:var(--text-muted);line-height:1.7"></p>
+            <p class="filter-title mt-3">Size:</p>
+            <div class="d-flex flex-wrap gap-2 mb-3" id="modalSizes">
+              <button class="size-btn" onclick="selectSize(this)">39</button>
+              <button class="size-btn active" onclick="selectSize(this)">40</button>
+              <button class="size-btn" onclick="selectSize(this)">41</button>
+              <button class="size-btn" onclick="selectSize(this)">42</button>
+              <button class="size-btn" onclick="selectSize(this)">43</button>
+            </div>
+            <div class="d-flex gap-3 mt-3">
+              <button class="btn btn-gold px-4" id="modalAddCart">
+                <i class="bi bi-bag-plus me-2"></i>Add to Cart
+              </button>
+              <button class="btn btn-outline-gold px-3" id="modalWishlist">
+                <i class="bi bi-heart"></i>
+              </button>
+            </div>
+            <div class="d-flex gap-3 mt-3 flex-wrap">
+              <span class="badge badge-onyx"><i class="bi bi-shield-check me-1"></i>100% Original</span>
+              <span class="badge badge-onyx"><i class="bi bi-truck me-1"></i>Free Ongkir</span>
+              <span class="badge badge-onyx"><i class="bi bi-arrow-repeat me-1"></i>30 Hari Return</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end offcanvas-dark" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>My Cart</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="mt-auto pt-3 border-top" style="border-color:rgba(201,168,76,0.15)!important">
+      <div class="d-flex justify-content-between mb-1">
+        <span class="text-secondary small">Subtotal</span>
+        <span class="gold-text fw-bold" id="cartTotal">Rp 0</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary small">Ongkir</span>
+        <span class="text-success small fw-bold">GRATIS</span>
+      </div>
+      <a href="checkout.html" id="cartCheckoutBtn" class="btn btn-gold w-100 mb-2" style="display:none">Checkout <i class="bi bi-arrow-right ms-2"></i></a>
+      <button id="cartClearBtn" class="btn btn-outline-secondary w-100 btn-sm" style="display:none">Kosongkan Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">Item added!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-section pt-5 pb-3 mt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand brand-logo mb-3 d-block" href="index.html">ONYX SNEAKERS</a>
+        <p class="text-secondary small">Toko sneakers premium Indonesia. Kami menghadirkan koleksi terbaik dari brand-brand ternama dunia dengan jaminan keaslian 100%.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="collection.html">Men's</a></li>
+          <li><a href="collection.html">Women's</a></li>
+          <li><a href="collection.html">Kids</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Info</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="article.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-telephone-fill gold-text me-2"></i>+62 21 5299 7799</li>
+          <li><i class="bi bi-envelope-fill gold-text me-2"></i>connect@onyxsneakers.id</li>
+          <li><i class="bi bi-clock-fill gold-text me-2"></i>Mon – Sat, 09.00 – 21.00 WIB</li>
+        </ul>
+        <div class="mt-3">
+          <p class="payment-we-accept">We Accept</p>
+          <div class="payment-row">
+            <span class="payment-cat-label">Cards</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Visa.png" alt="Visa" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Mastercard.png" alt="Mastercard" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">E-Wallet</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Gopay.png" alt="GoPay" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Dana.png" alt="DANA" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">Bank</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo BCA.png" alt="BCA" class="payment-icon"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="text-secondary small mb-0">© 2025 Onyx Sneakers. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary small me-3">Privacy Policy</a>
+        <a href="#" class="text-secondary small me-3">Terms of Service</a>
+        <a href="faq.html" class="text-secondary small">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+
+<script>
+// ================================================================
+//  PRODUCT DATA
+// ================================================================
+var allProducts = [
+  // PAGE 1
+  {page:1,brand:'nike',   badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/Nike Men.jpg',  name:'Air Force 1 Black Metallic Gold',    brandLabel:'Nike',        price:'Rp. 3.200.000',priceVal:3200000,rating:4,  reviews:500,desc:'Desain ikonik dengan unit Air Max terbesar yang pernah ada. Busa React menghadirkan kenyamanan luar biasa untuk penggunaan sehari-hari.'},
+  {page:1,brand:'adidas', badgeClass:'badge-hot',      badge:'HOT',   img:'img/Produk/Adidas Men.jpg',name:'Samba OG',                           brandLabel:'Adidas',      price:'Rp. 2.200.000',priceVal:2200000,rating:5,  reviews:200, desc:'Samba OG hadir dengan desain klasik yang telah ikonik sejak 1950. Upper kulit premium dengan detail suede memberikan tampilan yang timeless.'},
+  {page:1,brand:'converse',badgeClass:'',              badge:'',      img:'img/Produk/Converse Men.jpg', name:'Chuck 70 Canvas & Suede',            brandLabel:'Converse',    price:'Rp. 1.499.000',priceVal:1499000,rating:5,  reviews:150, desc:'Chuck 70 hadir dengan konstruksi canvas premium dan detail suede. Ikonik dan timeless.'},
+  {page:1,brand:'nb',     badgeClass:'badge-exclusive',badge:'EXCL',  img:'img/Produk/NB Women.png',       name:'1890 Unisex Sneakers - Yellow',      brandLabel:'New Balance', price:'Rp. 2.899.000',priceVal:2899000,rating:4,  reviews:300, desc:'New Balance 1890 menggabungkan estetika retro basketball dengan teknologi modern. Tersedia dalam colorway eksklusif.'},
+  {page:1,brand:'puma',   badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/Puma Women.png',   name:'Speedcat Leather Unisex',            brandLabel:'Puma',        price:'Rp. 1.899.000',priceVal:1899000,rating:4,  reviews:120, desc:'Puma Speedcat terinspirasi dari sepatu balap motorsport. Siluet low-profile dengan sol tipis yang sporty namun stylish.'},
+  {page:1,brand:'Nike',   badgeClass:'badge-limited',  badge:'LIMITED', img:'img/Produk/Nike Women1.png',name:'G.T. Cut 4 Kay Yow EP',brandLabel:'Nike',price:'Rp. 3.169.000',priceVal:3169000,rating:5,reviews:280,desc:'Nike G.T. Cut 4 Kay Yow EP menghadirkan teknologi Nike React terbaik dalam siluet low-profile yang revolusioner. Dirancang untuk gerakan cepat di lapangan basket dengan traction multidireksional. Hadir dalam colorway Kay Yow edisi spesial — koleksi limited yang selalu diminati.'},
+  // PAGE 2
+  {page:2,brand:'nike',   badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/Puma Men.jpg',name:'Majesty Sneakers Unisex',brandLabel:'Puma',price:'Rp. 1.599.000',priceVal:1599000,rating:4,reviews:1000,desc:'Puma Majesty hadir dengan desain unisex yang sleek dan timeless cocok untuk gaya kasual sehari-hari maupun tampilan semi-formal yang tetap nyaman.".'},
+  {page:2,brand:'adidas', badgeClass:'badge-hot',      badge:'HOT',   img:'img/Produk/Adidas Women.png',name:'SL 72 OG',brandLabel:'Adidas',  price:'Rp. 1.600.000',priceVal:1600000,rating:4.5,reviews:350,desc:'Adidas SL 72 OG — klasik yang kembali hadir. Desain retro ikonik era 70-an dengan warna purple bold dan aksen gold yang memukau. Upper suede premium, ringan, breathable, dan nyaman sepanjang hari. Cocok untuk tampilan kasual hingga streetwear.'},
+  {page:2,brand:'nb',     badgeClass:'badge-exclusive',badge:'EXCL',  img:'img/Produk/Converse Women.jpg',name:'Chuck Taylor All Star Lift Double Stack',  brandLabel:'Converse',price:'Rp. 1.399.000',priceVal:1399000,rating:5,reviews:450,desc:'Converse Chuck Taylor All Star Lift Double Stack menghadirkan sentuhan baru pada silhouette ikonik Chuck Taylor yang sudah dicintai selama puluhan tahun. Hadir dalam warna pink lembut yang feminin, sneakers ini tampil lebih bold dengan platform double stack yang tinggi dan eye-catching.'},
+  {page:2,brand:'jordan', badgeClass:'',               badge:'',      img:'img/Produk/NB Men.png',name:'1906 Men Sneakers Shoes - Black', brandLabel:'New Balance',  price:'Rp. 2.599.000',priceVal:2599000,rating:5,reviews:320,desc:'New Balance 1906 hadir sebagai perpaduan sempurna antara teknologi performa tinggi dan estetika modern yang sleek. Tampil full black yang bold dan maskulin, sneakers ini dirancang untuk kamu yang menginginkan kenyamanan maksimal tanpa mengorbankan gaya.'},
+  {page:2,brand:'puma',   badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/Nike Men1.jpg',name:'Air Jordan 1 Low SE', brandLabel:'Nike',    price:'Rp. 2.199.000', priceVal:2199000, rating:4.5,reviews:600,desc:'Nike Air Jordan 1 Low SE menjadi pilihan sempurna bagi kamu yang ingin tampil stylish dengan sentuhan heritage basketball yang kuat. '},
+  {page:2,brand:'nike',   badgeClass:'',               badge:'',      img:'img/Produk/Puma Women1.jpg', name:'Cilia Mode',brandLabel:'Puma',    price:'Rp. 899.000',priceVal:899000,rating:4,reviews:500,desc:'Puma Cilia Mode hadir sebagai sneakers lifestyle yang memadukan desain chunky retro dengan kenyamanan modern yang tak tertandingi. Tampil dalam warna pink pastel yang lembut dan feminin, sneakers ini menjadi pilihan sempurna untuk kamu yang ingin tampil cute, stylish, dan tetap nyaman sepanjang hari.'},
+  // PAGE 3
+  {page:3,brand:'adidas', badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/Adidas Men1.jpg',  name:'Italia 70s',    brandLabel:'Adidas',  price:'Rp. 2.000.000', priceVal:2000000, rating:4.5,reviews:200,desc:'Adidas Italia 70s menghadirkan kembali keanggunan sneakers klasik era 70-an dalam wujud yang lebih modern dan refined. Tampil dalam kombinasi warna hitam elegan dengan aksen three stripes merah marun yang khas, sneakers ini memancarkan aura vintage premium yang sulit ditandingi.'},
+  {page:3,brand:'nike',   badgeClass:'badge-hot',      badge:'HOT',   img:'img/Produk/Converse Women1.jpg',  name:'Wave Motion Trainer',  brandLabel:'Converse',    price:'Rp. 1.899.000',priceVal:1899000,rating:4,reviews:350, desc:'Converse Wave Motion Trainer hadir sebagai wajah baru Converse yang lebih bold dan futuristik. Meninggalkan kesan klasik canvas-nya, Wave Motion Trainer tampil dengan upper suede dan textile pink pastel yang lembut dipadu sol chunky bergelombang yang unik dan eye-catching.'},
+  {page:3,brand:'nb',     badgeClass:'badge-exclusive',badge:'EXCL',  img:'img/Produk/Nike Kids.jpg', name:'V5 RNR',          brandLabel:'Nike Kids',price:'Rp. 1.199.000',priceVal:1199000,rating:4.5,reviews:400 ,desc:'Nike V5 RNR hadir sebagai sneakers anak yang menggemaskan sekaligus fungsional. Tampil dalam kombinasi warna putih dan pink dengan swoosh merah yang mencolok, sneakers ini dirancang khusus untuk si kecil yang aktif dan penuh semangat.'},
+  {page:3,brand:'jordan', badgeClass:'',               badge:'',      img:'img/Produk/Puma Kids.jpg', name:'Anzarun Lite Kids',    brandLabel:'Puma Kids',  price:'Rp. 629.000',priceVal:629000,rating:4,reviews:250,desc:'Puma Anzarun Lite Kids hadir sebagai sneakers anak yang ringan, nyaman, dan penuh warna. Tampil dalam kombinasi warna hitam, biru, dan oranye yang energik, sneakers ini dirancang khusus untuk si kecil yang selalu bergerak aktif dan penuh semangat setiap harinya.'},
+  {page:3,brand:'puma',   badgeClass:'badge-new',      badge:'NEW',   img:'img/Produk/NB Kids.jpg', name:' Infant Sneakers Shoes - Purple',        brandLabel:'New Balance Kids',    price:'Rp. 699.000',priceVal:699000,rating:4,reviews:150, desc:'New Balance Infant Sneakers hadir sebagai pilihan sempurna untuk si kecil yang baru mulai belajar berjalan. Tampil dalam warna purple lavender yang lembut dan menggemaskan, sneakers bayi ini dirancang dengan memperhatikan kenyamanan dan keamanan kaki si kecil di setiap langkah pertamanya.'},
+  {page:3,brand:'adidas', badgeClass:'',      badge:'',img:'img/Produk/Nike Kids1.jpg', name:'Court Borough Low Recraft',     brandLabel:'Nike Kids',  price:'Rp. 539.000',priceVal:539000,rating:5.0,reviews:205,desc:'Nike Court Borough Low Recraft hadir sebagai sneakers anak yang keren dan penuh karakter. Tampil dalam kombinasi warna merah dan hitam yang bold dan berani, sneakers ini terinspirasi dari desain basketball klasik Nike yang sudah dicintai bertahun-tahun.'},
+];
+
+var currentPage = 1;
+var totalPages  = 3;
+var originalProducts = allProducts.slice(); // simpan urutan asli untuk "Terbaru"
+// Produk yang sedang dibuka di quick view
+var activeProduct = null; 
+
+// ================================================================
+//  HELPERS
+// ================================================================
+function renderStars(rating) {
+  var html = '';
+  for (var i = 1; i <= 5; i++) {
+    if (i <= Math.floor(rating))                html += '<i class="bi bi-star-fill"></i>';
+    else if (i - rating > 0 && i - rating < 1) html += '<i class="bi bi-star-half"></i>';
+    else                                         html += '<i class="bi bi-star"></i>';
+  }
+  return html;
+}
+
+// ================================================================
+//  RENDER PRODUK — pakai index global supaya quick view bisa akses
+// ================================================================
+function renderProducts(page) {
+  var grid = document.getElementById('allProductsGrid');
+  var pageProducts = allProducts.reduce(function(acc, p, idx) {
+    if (p.page === page) acc.push({ p: p, idx: idx });
+    return acc;
+  }, []);
+
+  var html = pageProducts.map(function(item) {
+    var p = item.p, idx = item.idx;
+    return (
+      '<div class="col-sm-6 col-xl-4 product-item" data-brand="' + p.brand + '">' +
+        '<div class="product-card">' +
+          '<div class="product-img-wrap">' +
+            '<img src="' + p.img + '" alt="' + p.name + '" class="product-img"' +
+              ' data-idx="' + idx + '" onclick="openQuickView(' + idx + ')" style="cursor:pointer"/>' +
+            (p.badge ? '<span class="badge ' + p.badgeClass + '">' + p.badge + '</span>' : '') +
+            '<div class="product-actions">' +
+              '<button class="btn-action wishlist-btn" title="Wishlist"><i class="bi bi-heart"></i></button>' +
+              '<button class="btn-action add-cart-btn" title="Add to Cart"' +
+                ' data-name="' + p.name + '" data-price="' + p.priceVal + '">' +
+                '<i class="bi bi-bag-plus"></i>' +
+              '</button>' +
+              '<button class="btn-action" title="Quick View" onclick="openQuickView(' + idx + ')">' +
+                '<i class="bi bi-eye"></i>' +
+              '</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="product-info p-3">' +
+            '<p class="product-brand">' + p.brandLabel + '</p>' +
+            '<h5 class="product-name">' + p.name + '</h5>' +
+            '<div class="d-flex justify-content-between align-items-center">' +
+              '<span class="product-price">' + p.price + '</span>' +
+              '<div class="star-rating">' + renderStars(p.rating) + '</div>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+  }).join('');
+
+  grid.style.opacity = '0';
+  grid.style.transition = 'opacity 0.22s';
+  setTimeout(function() {
+    grid.innerHTML = html;
+    grid.style.opacity = '1';
+    grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 220);
+}
+
+// ================================================================
+//  QUICK VIEW — dipanggil langsung dengan index
+// ================================================================
+function openQuickView(idx) {
+  var p = allProducts[idx];
+  if (!p) return;
+  activeProduct = p;
+
+  document.querySelector('.modal-product-img').src        = p.img;
+  document.querySelector('.modal-product-img').alt        = p.name;
+  document.querySelector('.modal-product-brand').textContent = p.brandLabel;
+  document.querySelector('.modal-product-name').textContent  = p.name;
+  document.querySelector('.modal-product-price').textContent = p.price;
+  document.querySelector('.modal-product-desc').textContent  = p.desc;
+
+  document.getElementById('modalStarRating').innerHTML =
+    renderStars(p.rating) +
+    '<span class="text-secondary small ms-2">(' + p.reviews + ' reviews)</span>';
+
+  // Reset size
+  document.querySelectorAll('#modalSizes .size-btn').forEach(function(b, i) {
+    b.classList.toggle('active', i === 1);
+  });
+
+  // Reset wishlist icon
+  var wIcon = document.querySelector('#modalWishlist i');
+  wIcon.className = 'bi bi-heart';
+  wIcon.style.color = '';
+
+  var modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('productModal'));
+  modal.show();
+}
+
+// ================================================================
+//  PAGINATION
+// ================================================================
+function renderPagination() {
+  var ul = document.getElementById('paginationEl');
+  var html = '<li class="page-item' + (currentPage===1?' disabled':'') + '">' +
+    '<a class="page-link" href="#" onclick="changePage(currentPage-1);return false;">&#8249;</a></li>';
+  for (var i = 1; i <= totalPages; i++) {
+    html += '<li class="page-item' + (i===currentPage?' active':'') + '">' +
+      '<a class="page-link" href="#" onclick="changePage(' + i + ');return false;">' + i + '</a></li>';
+  }
+  html += '<li class="page-item' + (currentPage===totalPages?' disabled':'') + '">' +
+    '<a class="page-link" href="#" onclick="changePage(currentPage+1);return false;">&#8250;</a></li>';
+  ul.innerHTML = html;
+}
+
+function changePage(page) {
+  if (page < 1 || page > totalPages) return;
+  currentPage = page;
+  renderPagination();
+  renderProducts(page);
+}
+
+// ================================================================
+//  EVENT DELEGATION — cart & wishlist (bekerja untuk elemen dinamis)
+// ================================================================
+document.addEventListener('click', function(e) {
+  // Add to cart di grid
+  var cartBtn = e.target.closest('.add-cart-btn');
+  if (cartBtn) {
+    var cartCard = cartBtn.closest('[class*="col-"], .product-card');
+    var cartImg = '';
+    if (cartCard) { var ci = cartCard.querySelector('img'); if (ci) cartImg = ci.src; }
+    addToCart(cartBtn.dataset.name, parseInt(cartBtn.dataset.price), cartImg);
+    return;
+  }
+
+  // Add to cart di modal
+  if (e.target.closest('#modalAddCart')) {
+    if (!activeProduct) return;
+    var modalImgEl = document.querySelector('.modal-product-img');
+    var modalImg = modalImgEl ? modalImgEl.src : '';
+    addToCart(activeProduct.name, activeProduct.priceVal, modalImg);
+    bootstrap.Modal.getInstance(document.getElementById('productModal')).hide();
+    // Buka cart
+    setTimeout(function(){
+      renderCart();
+      bootstrap.Offcanvas.getOrCreateInstance(document.getElementById('cartOffcanvas')).show();
+    }, 400);
+    return;
+  }
+
+  // Wishlist di grid
+  var wishBtn = e.target.closest('.wishlist-btn');
+  if (wishBtn) {
+    var icon = wishBtn.querySelector('i');
+    var filled = icon.classList.contains('bi-heart-fill');
+    icon.className = filled ? 'bi bi-heart' : 'bi bi-heart-fill';
+    icon.style.color = filled ? '' : '#e74c3c';
+    showToast(filled ? 'Dihapus dari wishlist.' : '❤ Ditambahkan ke wishlist!');
+    return;
+  }
+
+  // Wishlist di modal
+  if (e.target.closest('#modalWishlist')) {
+    var icon2 = document.querySelector('#modalWishlist i');
+    var filled2 = icon2.classList.contains('bi-heart-fill');
+    icon2.className = filled2 ? 'bi bi-heart' : 'bi bi-heart-fill';
+    icon2.style.color = filled2 ? '' : '#e74c3c';
+    showToast(filled2 ? 'Dihapus dari wishlist.' : '❤ Ditambahkan ke wishlist!');
+    return;
+  }
+});
+
+// ================================================================
+//  SIDEBAR FILTER & SIZE
+// ================================================================
+function selectSize(btn) {
+  var group = btn.closest('.d-flex');
+  group.querySelectorAll('.size-btn').forEach(function(b){ b.classList.remove('active'); });
+  btn.classList.add('active');
+}
+
+function updatePriceLabel(val) {
+  document.getElementById('priceLabel').textContent = 'Rp ' + parseInt(val).toLocaleString('id-ID');
+}
+
+function resetFilters() {
+  document.querySelectorAll('.form-check-input').forEach(function(cb){ cb.checked = false; });
+  document.getElementById('priceRange').value = 5000000;
+  updatePriceLabel(5000000);
+  document.querySelectorAll('#sidebarSizes .size-btn').forEach(function(b){ b.classList.remove('active'); });
+}
+
+function sortProducts(val) {
+  // Update label & active state
+  document.getElementById('sortLabel').textContent = val;
+  document.querySelectorAll('#sortDropdown').forEach(function(){});
+  document.querySelectorAll('.dropdown-menu .dropdown-item').forEach(function(el) {
+    el.classList.toggle('active', el.textContent.trim() === val);
+  });
+
+  // Sort allProducts array
+  allProducts.sort(function(a, b) {
+    if (val === 'Harga: Rendah ke Tinggi') return a.priceVal - b.priceVal;
+    if (val === 'Harga: Tinggi ke Rendah') return b.priceVal - a.priceVal;
+    if (val === 'Rating Tertinggi')        return b.rating - a.rating;
+    if (val === 'Paling Populer')          return b.reviews - a.reviews;
+    // Terbaru — restore original order
+    if (val === 'Terbaru') {
+      allProducts.length = 0;
+      originalProducts.forEach(function(p) { allProducts.push(p); });
+      allProducts.forEach(function(p, i) { p.page = Math.floor(i / 6) + 1; });
+      currentPage = 1; renderPagination(); renderProducts(1);
+      document.getElementById('sortLabel').textContent = val;
+      document.querySelectorAll('.dropdown-menu .dropdown-item').forEach(function(el) {
+        el.classList.toggle('active', el.textContent.trim() === val);
+      });
+      showToast('Diurutkan: ' + val);
+      return;
+    }
+    return 0;
+  });
+
+  // Reassign pages after sort
+  allProducts.forEach(function(p, i) { p.page = Math.floor(i / 6) + 1; });
+  var total = Math.ceil(allProducts.length / 6);
+  if (total !== totalPages) { totalPages = total; }
+
+  currentPage = 1;
+  renderPagination();
+  renderProducts(1);
+  showToast('Diurutkan: ' + val);
+}
+
+// ================================================================
+//  INIT
+// ================================================================
+document.addEventListener('DOMContentLoaded', function() {
+  renderProducts(1);
+  renderPagination();
+});
+</script>
+</body>
+</html>

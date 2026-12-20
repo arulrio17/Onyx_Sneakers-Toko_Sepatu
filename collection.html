@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collection – Onyx Sneakers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+   <link rel="shortcut icon" type="image/icon" href="img/Logo.png" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top onyx-navbar">
+  <div class="container">
+   <a class="navbar-brand brand-logo" href="index.html">ONYX SNEAKERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="collection.html">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="article.html">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item ms-lg-2">
+          <a href="products.html" class="btn btn-gold btn-sm px-3">Shop Now</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link position-relative" id="cartIcon">
+            <i class="bi bi-bag fs-5"></i>
+            <span class="badge bg-gold cart-badge" id="cartCount">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="collection-hero">
+  <div class="container position-relative z-1">
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb" class="mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Collection</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <span class="badge badge-limited mb-3 px-3 py-2 fs-7">
+          <i class="bi bi-stars me-1"></i> Season 2025 Edition
+        </span>
+        <h1 class="hero-title mb-3">Our <span class="gold-text">Collections</span></h1>
+        <p class="text-secondary fs-6" style="max-width:520px;">
+          Temukan koleksi eksklusif sneakers premium kami — dari Men's, Women's, hingga Kids. Setiap pasang dirancang untuk menemani gaya hidup aktif dan penuh percaya diri.
+        </p>
+        <!-- Stats row -->
+        <div class="row g-3 mt-3">
+          <div class="col-4">
+            <div class="stat-box">
+              <div class="stat-num" id="colStat1">0</div>
+              <div class="stat-label">Products</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-box">
+              <div class="stat-num" id="colStat2">0</div>
+              <div class="stat-label">Brands</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-box">
+              <div class="stat-num" id="colStat3">0</div>
+              <div class="stat-label">Happy Buyers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center mt-5 mt-lg-0">
+        <!-- Image link to products -->
+        <a href="products.html" class="d-block">
+          <img src="img/Banner Men.jpg"
+               alt="Onyx Collection 2025"
+               class="img-fluid rounded-3"
+               style="max-height:340px; object-fit:cover; box-shadow: 0 30px 60px rgba(0,0,0,0.6);"/>
+        </a>
+        <p class="text-secondary small mt-2">
+          <i class="bi bi-cursor-fill gold-text me-1"></i> Klik untuk lihat semua produk
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO STRIP -->
+<div class="promo-strip">
+  <div class="container">
+    <p class="text-center">
+      ✦ GRATIS ONGKIR SE-INDONESIA &nbsp;&nbsp;✦&nbsp;&nbsp; CICILAN 0% s/d 24 BULAN &nbsp;&nbsp;✦&nbsp;&nbsp; AUTHENTICITY GUARANTEED &nbsp;&nbsp;✦&nbsp;&nbsp; EASY RETURN 30 HARI
+    </p>
+  </div>
+</div>
+
+<!-- COLLECTION TABS -->
+<section class="py-5" style="background:#0a0a0a;">
+  <div class="container">
+
+    <!-- Tab Navigation -->
+    <ul class="nav collection-tab-nav justify-content-center border-bottom border-dark mb-5" id="collectionTabs">
+      <li class="nav-item">
+        <button class="nav-link active" data-tab="men">
+          <i class="bi bi-person-fill me-1"></i> Men's
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-tab="women">
+          <i class="bi bi-person-fill me-1"></i> Women's
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-tab="kids">
+          <i class="bi bi-emoji-smile-fill me-1"></i> Kids
+        </button>
+      </li>
+    </ul>
+
+    <!-- ======= MEN'S TAB ======= -->
+    <div id="tab-men" class="tab-content-section active">
+      <!-- Alert -->
+      <div class="alert alert-dismissible fade show mb-4" style="background:#1a1508; border:1px solid #C9A84C44; color:#C9A84C;" role="alert">
+        <i class="bi bi-fire me-2"></i>
+        <strong>Men's Flash Sale:</strong> Diskon hingga 40% untuk koleksi Air Max & Jordan — hanya sampai akhir bulan!
+        <button type="button" class="btn-close" data-bs-dismiss="alert" style="filter:invert(0.8) sepia(1) saturate(3) hue-rotate(10deg);"></button>
+      </div>
+
+      <!-- Filters row -->
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+        <div class="d-flex flex-wrap gap-2">
+          <button class="brand-filter-btn active">All Brands</button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-new">NEW</span>
+              <img src="img/Produk/Nike Men.jpg" alt="Nike Air Force 1 Black Metallic Gold"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Nike Air Force 1 Black Metallic Gold" data-price="3200000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Nike</p>
+              <p class="card-title">Air Force 1 Black Metallic Gold</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">40</span><span class="size-pill active">41</span>
+                <span class="size-pill">42</span><span class="size-pill">43</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 3.200.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-lg-3 col-md-4 col-sm-6" >
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-new">NEW</span>
+              <img src="img/Produk/Nike Men1.jpg" alt="Nike Air Jordan 1 Low SE"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Nike Air Jordan 1 Low SE" data-price="2199000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Nike</p>
+              <p class="card-title">Air Jordan 1 Low SE</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">40</span><span class="size-pill">41</span>
+                <span class="size-pill active">42</span><span class="size-pill">43</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 2.199.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-sale">-20%</span>
+              <img src="img/Produk/Adidas Men1.jpg" alt="Adidas Italia 70s"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Adidas Italia 70s" data-price="1600000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Adidas</p>
+              <p class="card-title">Italia 70s</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">40</span><span class="size-pill">41</span>
+                <span class="size-pill">42</span><span class="size-pill">43</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 1.600.000</span>
+                  <span class="price-old ms-2">Rp 2.000.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-sale">HOT</span>
+              <img src="img/Produk/Adidas Men.jpg" alt="Adidas Samba OG"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Adidas Samba OG" data-price="2200000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Adidas</p>
+              <p class="card-title">Samba OG</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">40</span><span class="size-pill active">41</span>
+                <span class="size-pill">42</span><span class="size-pill">44</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 2.200.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <img src="img/Produk/Converse Men.jpg" alt="Converse Chuck 70 Canvas & Suede"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Converse Chuck 70 Canvas & Suede" data-price="1499000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Converse</p>
+              <p class="card-title">Chuck 70 Canvas & Suede</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">41</span><span class="size-pill active">42</span>
+                <span class="size-pill">43</span><span class="size-pill">44</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 1.499.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-new">NEW</span>
+              <img src="img/Produk/Puma Men.jpg" alt="Puma Majesty Sneakers Unisex"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Puma Majesty Sneakers Unisex" data-price="1599000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Puma</p>
+              <p class="card-title">Majesty Sneakers Unisex</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">40</span><span class="size-pill active">42</span>
+                <span class="size-pill">43</span><span class="size-pill">44</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 1.599.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 7 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <img src="img/Produk/NB Men.png" alt="New Balance 1906 Men Sneakers Shoes - Black"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="New Balance 1906 Men Sneakers Shoes - Black" data-price="2599000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">New Balance</p>
+              <p class="card-title">1906 Men Sneakers Shoes - Black</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">40</span><span class="size-pill">42</span>
+                <span class="size-pill active">43</span><span class="size-pill">44</span>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <span class="price">Rp. 2.599.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- end menGrid -->
+
+      <!-- Load More progress -->
+      <div class="text-center mt-5">
+        <div class="progress mb-3" style="background:#1e1e1e; height:4px; max-width:300px; margin:0 auto;">
+          <div class="progress-bar" role="progressbar" style="width:65%; background:#C9A84C;"></div>
+        </div>
+        <p class="progress-label">Menampilkan 8 dari 24 produk</p>
+        <button class="btn btn-outline-gold mt-2" onclick="loadMoreItems()">
+          <i class="bi bi-arrow-down-circle me-2"></i>Load More
+        </button>
+      </div>
+    </div>
+
+    <!-- ======= WOMEN'S TAB ======= -->
+    <div id="tab-women" class="tab-content-section">
+      <div class="alert fade show mb-4" style="background:#160d17; border:1px solid #9b59b677; color:#d7a8e6;" role="alert">
+        <i class="bi bi-gem me-2"></i>
+        <strong>Women's Exclusive:</strong> Koleksi baru Just Dropped — dapatkan free pouch senilai Rp 250.000 untuk setiap pembelian!
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <button class="brand-filter-btn active">All Brands</button>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-sale">HOT</span>
+              <img src="img/Produk/Adidas Women.png" alt="Adidas SL 72 OG"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Adidas SL 72 OG" data-price="1600000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Adidas</p>
+              <p class="card-title">SL 72 OG</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 1.600.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-new">NEW</span>
+              <img src="img/Produk/Puma Women.png" alt="Puma Speedcat Leather Unisex"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Puma Speedcat Leather Unisex" data-price="1899000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Puma</p>
+              <p class="card-title">Speedcat Leather Unisex</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="price">Rp. 1.899.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+               <span class="collection-badge badge-limited">LIMITED</span>
+              <img src="img/Produk/Nike Women1.png" alt="Nike G.T. Cut 4 Kay Yow EP"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Nike G.T. Cut 4 Kay Yow EP" data-price="3169000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Nike</p>
+              <p class="card-title">Nike G.T. Cut 4 Kay Yow EP</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 3.169.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <img src="img/Produk/Puma Women1.jpg" alt="Puma Cilia Mode"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Puma Cilia Mode" data-price="899000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Puma</p>
+              <p class="card-title">Cilia Mode</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 899.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.8</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-exclusive">EXCL</span>
+              <img src="img/Produk/NB Women.png" alt="New Balance 1890 Unisex Sneakers - Yellow"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Puma Cilia Mode" data-price="2899000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">New Balance</p>
+              <p class="card-title">1890 Unisex Sneakers - Yellow</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 2.899.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-sale">HOT</span>
+              <img src="img/Produk/Converse Women1.jpg" alt="Converse Wave Motion Trainer"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Converse Wave Motion Trainer" data-price="1899000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Converse</p>
+              <p class="card-title">Wave Motion Trainer</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 1.899.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-exclusive">EXCL</span>
+              <img src="img/Produk/Converse Women.jpg" alt="Converse Chuck Taylor All Star Lift Double Stack"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Converse 
+                Chuck Taylor All Star Lift Double Stack" data-price="1399000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Converse</p>
+              <p class="card-title">Chuck Taylor All Star Lift Double Stack</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill active">39</span><span class="size-pill">40</span>
+                <span class="size-pill">41</span><span class="size-pill">42</span>
+                <span class="size-pill">43</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 1.399.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!--End-->
+
+    <!-- ======= KIDS TAB ======= -->
+    <div id="tab-kids" class="tab-content-section">
+      <div class="alert fade show mb-4" style="background:#0d1615; border:1px solid #27ae6077; color:#7ed8a8;" role="alert">
+        <i class="bi bi-emoji-smile me-2"></i>
+        <strong>Kids Zone:</strong> Beli 2 pasang gratis 1 kaos kaki Onyx eksklusif — berlaku untuk semua produk Kids!
+      </div>
+      <!-- Filters row -->
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+        <div class="d-flex flex-wrap gap-2">
+          <button class="brand-filter-btn active">All Brands</button>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-exclusive">EXCL</span>
+              <img src="img/Produk/Nike Kids.jpg" alt="Nike Kids V5 RNR"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Nike Kids V5 RNR" data-price="1199000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Nike Kids</p>
+              <p class="card-title">V5 RNR</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">30</span><span class="size-pill active">31</span>
+                <span class="size-pill">32</span><span class="size-pill">33</span><span class="size-pill">34</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 1.199.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.5</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <span class="collection-badge badge-new">NEW</span>
+              <img src="img/Produk/NB Kids.jpg" alt="New Balance Kids Infant Sneakers Shoes - Purple"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="New Balance Kids 
+                Infant Sneakers Shoes - Purple" data-price="699000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">New Balance Kids</p>
+              <p class="card-title">Infant Sneakers Shoes - Purple</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">30</span><span class="size-pill active">31</span>
+                <span class="size-pill">32</span><span class="size-pill">33</span><span class="size-pill">34</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 699.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <img src="img/Produk/Puma Kids.jpg" alt="Puma Kids"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Puma Kids Rider" data-price="629000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Puma Kids</p>
+              <p class="card-title">Anzarun Lite Kids</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">30</span><span class="size-pill active">31</span>
+                <span class="size-pill">32</span><span class="size-pill">33</span><span class="size-pill">34</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="price">Rp. 629.000</span>
+                </div>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">4.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="collection-card h-100">
+            <div class="img-wrap">
+              <img src="img/Produk/Nike Kids1.jpg" alt="Nike Kids Court Borough Low Recraft"/>
+              <div class="img-overlay">
+                <button class="wishlist-btn" onclick="toggleWishlistCol(this)"><i class="bi bi-heart"></i></button>
+                <button class="btn btn-gold btn-sm add-to-cart-btn" data-name="Nike Kids Court Borough Low Recraft" data-price="539000">
+                  <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-subtitle">Nike Kids</p>
+              <p class="card-title">Court Borough Low Recraft</p>
+              <div class="d-flex flex-wrap mb-2">
+                <span class="size-pill">30</span><span class="size-pill active">31</span>
+                <span class="size-pill">32</span><span class="size-pill">33</span><span class="size-pill">34</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rp. 539.000</span>
+                <div class="d-flex gap-1">
+                  <i class="bi bi-star-fill" style="color:#C9A84C;font-size:0.75rem;"></i>
+                  <span class="text-secondary" style="font-size:0.75rem;">5.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- end kids -->
+
+  </div>
+</section>
+
+
+<!-- LOOKBOOK / STYLE GUIDE -->
+<section class="py-5" style="background:#0a0a0a;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="gold-text small letter-spacing fw-semibold text-uppercase mb-2">Style Inspiration</p>
+      <h2 style="font-family:'Cormorant Garamond',serif; font-size:2.2rem; color:#eee;">
+        Lookbook 2025
+      </h2>
+      <p class="text-secondary">Inspirasi gaya terbaik untuk setiap momen</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="lookbook-img" style="height:400px;">
+          <img src="img/Banner Street Style.jpg"
+               alt="Street Style" style="height:100%; object-fit:cover;"/>
+          <div class="lookbook-overlay">
+            <h5 class="mb-1" style="font-family:'Rajdhani',sans-serif; font-weight:700;">Street Style</h5>
+            <p class="small text-secondary mb-2">Own the streets, own the moment</p>
+            <a href="products.html" class="btn btn-gold btn-sm">Shop the Look</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="row g-3 h-100">
+          <div class="col-12">
+            <div class="lookbook-img" style="height:400px;">
+              <img src="img/Banner Sport.png"
+                   alt="Sport Performance" style="height:100%; object-fit:cover;"/>
+              <div class="lookbook-overlay">
+                <h5 class="mb-1" style="font-family:'Rajdhani',sans-serif; font-weight:700;">Sport Performance</h5>
+                <p class="small text-secondary mb-2">Built for the pitch, made for glory</p>
+                <a href="products.html" class="btn btn-gold btn-sm mt-1">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIZE GUIDE ACCORDION -->
+<section class="py-5" style="background:#0d0d0d;">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-6">
+        <p class="gold-text small letter-spacing fw-semibold text-uppercase mb-2">Panduan Ukuran</p>
+        <h2 style="font-family:'Cormorant Garamond',serif; font-size:2rem; color:#eee;" class="mb-4">
+          Size Guide
+        </h2>
+        <div class="accordion" id="sizeAccordion">
+          <div class="accordion-item" style="background:#111; border:1px solid #1e1e1e;">
+            <h2 class="accordion-header">
+              <button class="accordion-button" style="background:#111; color:#eee; box-shadow:none;"
+                      type="button" data-bs-toggle="collapse" data-bs-target="#sizeAdult">
+                <i class="bi bi-person me-2 gold-text"></i> Men's & Women's Size Chart
+              </button>
+            </h2>
+            <div id="sizeAdult" class="accordion-collapse collapse show" data-bs-parent="#sizeAccordion">
+              <div class="accordion-body" style="color:#aaa;">
+                <div class="table-responsive">
+                  <table class="table table-dark table-sm table-bordered" style="font-family:'Rajdhani',sans-serif; font-size:0.85rem;">
+                    <thead>
+                      <tr style="color:#C9A84C;">
+                        <th>US</th><th>EU</th><th>UK</th><th>CM</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>7</td><td>40</td><td>6</td><td>25.0</td></tr>
+                      <tr><td>8</td><td>41</td><td>7</td><td>26.0</td></tr>
+                      <tr><td>9</td><td>42</td><td>8</td><td>27.0</td></tr>
+                      <tr><td>10</td><td>43</td><td>9</td><td>28.0</td></tr>
+                      <tr><td>11</td><td>44</td><td>10</td><td>29.0</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item mt-1" style="background:#111; border:1px solid #1e1e1e;">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" style="background:#111; color:#eee; box-shadow:none;"
+                      type="button" data-bs-toggle="collapse" data-bs-target="#sizeKids">
+                <i class="bi bi-emoji-smile me-2 gold-text"></i> Kids Size Chart
+              </button>
+            </h2>
+            <div id="sizeKids" class="accordion-collapse collapse" data-bs-parent="#sizeAccordion">
+              <div class="accordion-body" style="color:#aaa;">
+                <div class="table-responsive">
+                  <table class="table table-dark table-sm table-bordered" style="font-family:'Rajdhani',sans-serif; font-size:0.85rem;">
+                    <thead>
+                      <tr style="color:#C9A84C;"><th>US Kids</th><th>EU</th><th>CM</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>2K</td><td>33</td><td>20.5</td></tr>
+                      <tr><td>3K</td><td>34</td><td>21.5</td></tr>
+                      <tr><td>4K</td><td>35</td><td>22.5</td></tr>
+                      <tr><td>5K</td><td>37</td><td>23.5</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item mt-1" style="background:#111; border:1px solid #1e1e1e;">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" style="background:#111; color:#eee; box-shadow:none;"
+                      type="button" data-bs-toggle="collapse" data-bs-target="#sizeTips">
+                <i class="bi bi-lightbulb me-2 gold-text"></i> Tips Memilih Ukuran
+              </button>
+            </h2>
+            <div id="sizeTips" class="accordion-collapse collapse" data-bs-parent="#sizeAccordion">
+              <div class="accordion-body" style="color:#aaa;">
+                <ul class="mb-0 ps-3" style="font-family:'Rajdhani',sans-serif;">
+                  <li class="mb-2">Ukur kaki di sore hari ketika kaki sedikit membengkak</li>
+                  <li class="mb-2">Sisakan 1cm ruang antara ujung jari dan ujung sepatu</li>
+                  <li class="mb-2">Untuk running shoes, disarankan naik setengah size</li>
+                  <li>Gunakan kaos kaki yang akan dipakai saat mengukur</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER CTA -->
+<section class="py-5" style="background:linear-gradient(135deg, #111 0%, #1a1508 100%);">
+  <div class="container text-center">
+    <p class="gold-text small letter-spacing fw-semibold text-uppercase mb-2">
+      <i class="bi bi-envelope me-1"></i> Newsletter
+    </p>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-size:2rem; color:#eee;" class="mb-2">
+      Be the First to Know
+    </h2>
+    <p class="text-secondary mb-4">Daftar dan dapatkan notifikasi koleksi baru & penawaran eksklusif anggota.</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Masukkan email kamu..."
+                 style="background:#0d0d0d; border-color:#2a2a2a; color:#eee;"
+                 id="colNewsletterEmail"/>
+          <button class="btn btn-gold" onclick="subscribeNewsletter('colNewsletterEmail')">
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end offcanvas-dark" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>My Cart</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="mt-auto pt-3 border-top" style="border-color:rgba(201,168,76,0.15)!important">
+      <div class="d-flex justify-content-between mb-1">
+        <span class="text-secondary small">Subtotal</span>
+        <span class="gold-text fw-bold" id="cartTotal">Rp 0</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary small">Ongkir</span>
+        <span class="text-success small fw-bold">GRATIS</span>
+      </div>
+      <a href="checkout.html" id="cartCheckoutBtn" class="btn btn-gold w-100 mb-2" style="display:none">Checkout <i class="bi bi-arrow-right ms-2"></i></a>
+      <button id="cartClearBtn" class="btn btn-outline-secondary w-100 btn-sm" style="display:none">Kosongkan Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-section pt-5 pb-3 mt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand brand-logo mb-3 d-block" href="index.html">ONYX SNEAKERS</a>
+        <p class="text-secondary small">Toko sneakers premium Indonesia. Kami menghadirkan koleksi terbaik dari brand-brand ternama dunia dengan jaminan keaslian 100%.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="collection.html">Men's</a></li>
+          <li><a href="collection.html">Women's</a></li>
+          <li><a href="collection.html">Kids</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Info</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="article.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-telephone-fill gold-text me-2"></i>+62 21 5299 7799</li>
+          <li><i class="bi bi-envelope-fill gold-text me-2"></i>connect@onyxsneakers.id</li>
+          <li><i class="bi bi-clock-fill gold-text me-2"></i>Mon – Sat, 09.00 – 21.00 WIB</li>
+        </ul>
+        <div class="mt-3">
+          <p class="payment-we-accept">We Accept</p>
+          <div class="payment-row">
+            <span class="payment-cat-label">Cards</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Visa.png" alt="Visa" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Mastercard.png" alt="Mastercard" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">E-Wallet</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Gopay.png" alt="GoPay" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Dana.png" alt="DANA" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">Bank</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo BCA.png" alt="BCA" class="payment-icon"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="text-secondary small mb-0">© 2025 Onyx Sneakers. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary small me-3">Privacy Policy</a>
+        <a href="#" class="text-secondary small me-3">Terms of Service</a>
+        <a href="faq.html" class="text-secondary small">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+<script>
+  // ===== COLLECTION PAGE JS =====
+
+  // 1. Tab switcher
+  document.querySelectorAll('[data-tab]').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('[data-tab]').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const tab = this.getAttribute('data-tab');
+      document.querySelectorAll('.tab-content-section').forEach(s => s.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+    });
+  });
+
+  // 2. Sort collection (simulated)
+  function sortCollection(tab) {
+    const val = document.getElementById(tab + 'Sort').value;
+    const labels = { featured: 'Featured', 'price-low': 'Price ↑', 'price-high': 'Price ↓', newest: 'Newest First' };
+    showToast('Sort: ' + (labels[val] || val));
+  }
+
+  // 3. Load more items
+  function loadMoreItems() {
+    showToast('Memuat lebih banyak produk...');
+    document.querySelector('.progress-bar').style.width = '100%';
+    setTimeout(() => {
+      document.querySelector('.progress-label').textContent = 'Menampilkan semua 24 produk';
+      document.querySelector('[onclick="loadMoreItems()"]').disabled = true;
+      document.querySelector('[onclick="loadMoreItems()"]').textContent = 'All Loaded';
+    }, 1200);
+  }
+
+  // 4. Wishlist toggle for collection page
+  function toggleWishlistCol(btn) {
+    btn.classList.toggle('active');
+    const icon = btn.querySelector('i');
+    if (btn.classList.contains('active')) {
+      icon.className = 'bi bi-heart-fill';
+      showToast('Ditambahkan ke wishlist ❤️');
+    } else {
+      icon.className = 'bi bi-heart';
+      showToast('Dihapus dari wishlist');
+    }
+  }
+
+  // 5. Newsletter for this page
+  function subscribeNewsletter(inputId) {
+    const val = document.getElementById(inputId).value;
+    if (val && val.includes('@')) {
+      showToast('Sukses! ' + val + ' telah terdaftar. 🎉');
+      document.getElementById(inputId).value = '';
+    } else {
+      showToast('Masukkan email yang valid terlebih dahulu.');
+    }
+  }
+
+  // 6. Animated counter for hero stats
+  function animateCollectionStats() {
+    animateValue('colStat1', 0, 320, 1800);
+    animateValue('colStat2', 0, 18, 1200);
+    animateValue('colStat3', 0, 9400, 2200, 'K');
+  }
+
+  function animateValue(id, start, end, duration, suffix) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    let startTime = null;
+    function update(timestamp) {
+      if (!startTime) startTime = timestamp;
+      const progress = Math.min((timestamp - startTime) / duration, 1);
+      const val = Math.floor(progress * (end - start) + start);
+      el.textContent = val + (suffix || '+');
+      if (progress < 1) requestAnimationFrame(update);
+    }
+    requestAnimationFrame(update);
+  }
+
+  // Trigger stats on scroll into view
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCollectionStats();
+        statsObserver.disconnect();
+      }
+    });
+  });
+  const statsEl = document.getElementById('colStat1');
+  if (statsEl) statsObserver.observe(statsEl.closest('.row'));
+
+  // 7. Size pill toggle
+  document.querySelectorAll('.size-pill').forEach(pill => {
+    pill.addEventListener('click', function() {
+      this.closest('.d-flex').querySelectorAll('.size-pill').forEach(p => p.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // showToast fallback
+  function showToast(msg) {
+    // use main.js showToast if available, else simple alert fallback
+    if (typeof window.showToast === 'function') {
+      window.showToast(msg);
+    } else {
+      const t = document.createElement('div');
+      t.style.cssText = 'position:fixed;bottom:30px;right:30px;background:#1a1508;border:1px solid #C9A84C55;color:#eee;padding:12px 20px;border-radius:8px;z-index:9999;font-family:Rajdhani,sans-serif;font-size:0.9rem;';
+      t.textContent = msg;
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 3000);
+    }
+  }
+</script>
+
+<!-- TOAST NOTIFICATION -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+  <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">Item added to cart!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

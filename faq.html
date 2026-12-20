@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ – Onyx Sneakers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+   <link rel="shortcut icon" type="image/icon" href="img/Logo.png" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top onyx-navbar">
+  <div class="container">
+  <a class="navbar-brand brand-logo" href="index.html">ONYX SNEAKERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="collection.html">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="article.html">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item ms-lg-2"><a href="products.html" class="btn btn-gold btn-sm px-3">Shop Now</a></li>
+        <li class="nav-item"><a href="#" class="nav-link position-relative" id="cartIcon"><i class="bi bi-bag fs-5"></i><span class="badge bg-gold cart-badge" id="cartCount">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container position-relative z-1">
+    <p class="section-eyebrow">Help Center</p>
+    <h1 class="section-title">Frequently Asked <span class="gold-text">Questions</span></h1>
+    <nav aria-label="breadcrumb" class="mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">FAQ</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <!-- FAQ TABS (Bootstrap Nav Tabs Component) -->
+        <ul class="nav nav-tabs mb-4" id="faqTabs" style="border-color:rgba(201,168,76,0.2)">
+          <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-order" style="color:var(--text-muted);border:none;border-bottom:2px solid transparent">Pemesanan</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-shipping" style="color:var(--text-muted);border:none">Pengiriman</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-return" style="color:var(--text-muted);border:none">Return</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-auth" style="color:var(--text-muted);border:none">Keaslian</button>
+          </li>
+        </ul>
+
+        <style>
+          #faqTabs .nav-link.active { color: var(--gold) !important; border-bottom: 2px solid var(--gold) !important; background: transparent !important; }
+          #faqTabs .nav-link:hover { color: var(--gold) !important; }
+        </style>
+
+        <div class="tab-content">
+          <!-- TAB: Order -->
+          <div class="tab-pane fade show active" id="tab-order">
+            <div class="accordion accordion-onyx" id="faqOrder">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    Bagaimana cara memesan produk di Onyx Sneakers?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqOrder">
+                  <div class="accordion-body">
+                    Pemesanan di Onyx Sneakers sangat mudah. Pilih produk yang Anda inginkan, tentukan ukuran yang sesuai, tambahkan ke keranjang belanja, lalu lanjutkan ke proses checkout. Kami menerima pembayaran melalui transfer bank, kartu kredit/debit, dan berbagai dompet digital seperti GoPay, OVO, dan DANA.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Apakah saya bisa mengubah atau membatalkan pesanan?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqOrder">
+                  <div class="accordion-body">
+                    Perubahan atau pembatalan pesanan hanya dapat dilakukan dalam 1 jam setelah pemesanan, sebelum pesanan diproses. Hubungi customer service kami segera melalui WhatsApp atau email jika Anda perlu melakukan perubahan.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Metode pembayaran apa saja yang tersedia?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqOrder">
+                  <div class="accordion-body">
+                    Kami menerima berbagai metode pembayaran: Transfer Bank (BCA, Mandiri, BNI, BRI), Kartu Kredit/Debit Visa & Mastercard, GoPay, OVO, DANA, ShopeePay, dan bayar di tempat (COD) untuk area Jakarta dan sekitarnya.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+                    Apakah tersedia program cicilan?
+                  </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqOrder">
+                  <div class="accordion-body">
+                    Ya! Kami bekerjasama dengan beberapa bank untuk memberikan fasilitas cicilan 0% hingga 24 bulan untuk pembelian minimum Rp 1.000.000 menggunakan kartu kredit BCA, Mandiri, BNI, CIMB Niaga, dan Permata Bank.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB: Shipping -->
+          <div class="tab-pane fade" id="tab-shipping">
+            <div class="accordion accordion-onyx" id="faqShipping">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                    Berapa lama estimasi pengiriman?
+                  </button>
+                </h2>
+                <div id="faq5" class="accordion-collapse collapse show" data-bs-parent="#faqShipping">
+                  <div class="accordion-body">
+                    Estimasi pengiriman tergantung lokasi tujuan: Jakarta (Same Day/Next Day), Jawa 2-3 hari, Luar Jawa 3-7 hari kerja. Untuk layanan ekspres, tersedia opsi JNE YES, J&T Same Day, dan Gosend Instant untuk wilayah Jakarta.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">
+                    Apakah ada biaya pengiriman?
+                  </button>
+                </h2>
+                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqShipping">
+                  <div class="accordion-body">
+                    Pengiriman GRATIS untuk semua pesanan minimum Rp 500.000 ke seluruh wilayah Indonesia! Untuk pesanan di bawah Rp 500.000, biaya pengiriman dihitung berdasarkan berat paket dan jarak pengiriman.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq7">
+                    Bagaimana cara melacak pesanan saya?
+                  </button>
+                </h2>
+                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqShipping">
+                  <div class="accordion-body">
+                    Setelah pesanan dikirim, Anda akan mendapatkan nomor resi melalui email dan WhatsApp. Gunakan nomor resi tersebut untuk tracking di website ekspedisi terkait. Kami menggunakan JNE, J&T, SiCepat, dan Gosend sebagai mitra ekspedisi resmi.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB: Return -->
+          <div class="tab-pane fade" id="tab-return">
+            <div class="accordion accordion-onyx" id="faqReturn">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                    Bagaimana kebijakan return dan pengembalian produk?
+                  </button>
+                </h2>
+                <div id="faq8" class="accordion-collapse collapse show" data-bs-parent="#faqReturn">
+                  <div class="accordion-body">
+                    Kami menerima return dalam 30 hari sejak produk diterima, dengan syarat: produk dalam kondisi baru, belum digunakan, tag masih terpasang, dan dalam kemasan asli. Biaya pengiriman return ditanggung Onyx Sneakers untuk kasus produk cacat atau salah kirim.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq9">
+                    Berapa lama proses refund?
+                  </button>
+                </h2>
+                <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqReturn">
+                  <div class="accordion-body">
+                    Proses refund memerlukan 3-7 hari kerja setelah produk return kami terima dan diverifikasi. Refund akan dilakukan ke metode pembayaran asli. Untuk transfer bank, prosesnya 1-3 hari kerja. Untuk dompet digital, prosesnya 1-2 hari kerja.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB: Authenticity -->
+          <div class="tab-pane fade" id="tab-auth">
+            <div class="accordion accordion-onyx" id="faqAuth">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                    Bagaimana Onyx Sneakers memastikan keaslian produk?
+                  </button>
+                </h2>
+                <div id="faq10" class="accordion-collapse collapse show" data-bs-parent="#faqAuth">
+                  <div class="accordion-body">
+                    Setiap produk melewati proses autentikasi 50+ titik verifikasi oleh tim ahli kami yang telah berpengalaman lebih dari 10 tahun. Kami memeriksa jahitan, material, label, barcode, konstruksi sol, dan banyak detail lainnya yang membedakan produk asli dari palsu.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq11">
+                    Apakah ada garansi keaslian produk?
+                  </button>
+                </h2>
+                <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAuth">
+                  <div class="accordion-body">
+                    Absolut! Setiap produk yang kami jual dilengkapi dengan Onyx Authenticity Certificate dan hologram keamanan eksklusif. Jika Anda dapat membuktikan bahwa produk yang Anda terima bukan asli, kami akan mengembalikan uang Anda 100% tanpa pertanyaan.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq12">
+                    Dari mana produk-produk Onyx Sneakers berasal?
+                  </button>
+                </h2>
+                <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAuth">
+                  <div class="accordion-body">
+                    Produk kami diperoleh langsung dari distributor resmi brand, authorized retailers internasional, dan outlet resmi brand di berbagai negara. Kami memiliki jaringan mitra terpercaya di Amerika Serikat, Eropa, Jepang, dan Korea Selatan.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+        <div class="filter-sidebar mb-4">
+          <p class="filter-title">Still Have Questions?</p>
+          <p class="text-secondary small mb-3">Tidak menemukan jawaban yang dicari? Hubungi tim kami langsung.</p>
+          <a href="contact.html" class="btn btn-gold w-100 mb-2"><i class="bi bi-envelope me-2"></i>Email Us</a>
+          <a href="#" class="btn btn-outline-gold w-100"><i class="bi bi-whatsapp me-2"></i>WhatsApp</a>
+        </div>
+
+        <div class="filter-sidebar mb-4">
+          <p class="filter-title">Popular Topics</p>
+          <ul class="list-group list-group-onyx">
+            <li class="list-group-item"><i class="bi bi-truck me-2 gold-text"></i>Tracking Pesanan</li>
+            <li class="list-group-item"><i class="bi bi-arrow-repeat me-2 gold-text"></i>Proses Return</li>
+            <li class="list-group-item"><i class="bi bi-shield-check me-2 gold-text"></i>Verifikasi Keaslian</li>
+            <li class="list-group-item"><i class="bi bi-credit-card me-2 gold-text"></i>Metode Pembayaran</li>
+            <li class="list-group-item"><i class="bi bi-ruler me-2 gold-text"></i>Panduan Ukuran</li>
+          </ul>
+        </div>
+
+        <!-- Bootstrap Spinner in Card (Component) -->
+        <div class="filter-sidebar">
+          <p class="filter-title">Live Chat</p>
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="spinner-grow spinner-grow-sm text-success" role="status" style="width:10px;height:10px"></div>
+            <span class="text-secondary small">Tim kami online</span>
+          </div>
+          <p class="text-secondary small mb-3">Rata-rata respons: <strong class="gold-text">< 5 menit</strong></p>
+          <button class="btn btn-gold w-100" onclick="showToast('Live chat akan segera hadir!')">
+            <i class="bi bi-chat-dots me-2"></i>Start Live Chat
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">Done!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end offcanvas-dark" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>My Cart</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="mt-auto pt-3 border-top" style="border-color:rgba(201,168,76,0.15)!important">
+      <div class="d-flex justify-content-between mb-1">
+        <span class="text-secondary small">Subtotal</span>
+        <span class="gold-text fw-bold" id="cartTotal">Rp 0</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary small">Ongkir</span>
+        <span class="text-success small fw-bold">GRATIS</span>
+      </div>
+      <a href="checkout.html" id="cartCheckoutBtn" class="btn btn-gold w-100 mb-2" style="display:none">Checkout <i class="bi bi-arrow-right ms-2"></i></a>
+      <button id="cartClearBtn" class="btn btn-outline-secondary w-100 btn-sm" style="display:none">Kosongkan Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-section pt-5 pb-3 mt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand brand-logo mb-3 d-block" href="index.html">ONYX SNEAKERS</a>
+        <p class="text-secondary small">Toko sneakers premium Indonesia. Kami menghadirkan koleksi terbaik dari brand-brand ternama dunia dengan jaminan keaslian 100%.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="collection.html">Men's</a></li>
+          <li><a href="collection.html">Women's</a></li>
+          <li><a href="collection.html">Kids</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Info</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="article.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-telephone-fill gold-text me-2"></i>+62 21 5299 7799</li>
+          <li><i class="bi bi-envelope-fill gold-text me-2"></i>connect@onyxsneakers.id</li>
+          <li><i class="bi bi-clock-fill gold-text me-2"></i>Mon – Sat, 09.00 – 21.00 WIB</li>
+        </ul>
+        <div class="mt-3">
+          <p class="payment-we-accept">We Accept</p>
+          <div class="payment-row">
+            <span class="payment-cat-label">Cards</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Visa.png" alt="Visa" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Mastercard.png" alt="Mastercard" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">E-Wallet</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Gopay.png" alt="GoPay" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Dana.png" alt="DANA" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">Bank</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo BCA.png" alt="BCA" class="payment-icon"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="text-secondary small mb-0">© 2025 Onyx Sneakers. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary small me-3">Privacy Policy</a>
+        <a href="#" class="text-secondary small me-3">Terms of Service</a>
+        <a href="faq.html" class="text-secondary small">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

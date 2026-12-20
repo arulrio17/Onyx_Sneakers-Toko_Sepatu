@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Onyx Sneakers – Premium Footwear</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="shortcut icon" type="image/icon" href="img/Logo.png" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top onyx-navbar">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="index.html">ONYX SNEAKERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="collection.html">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="article.html">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item ms-lg-2">
+          <a href="products.html" class="btn btn-gold btn-sm px-3">Shop Now</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link position-relative" id="cartIcon">
+            <i class="bi bi-bag fs-5"></i>
+            <span class="badge bg-gold cart-badge" id="cartCount">0</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link position-relative" id="audioToggle" title="Play/Pause Music" style="transition:color 0.2s;">
+            <i class="bi bi-music-note-beamed fs-5" id="audioIcon"></i>
+            <span class="audio-playing-dot" id="audioPlayingDot"></span>
+          </a> 
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center">
+  <div class="hero-overlay"></div>
+  <div class="container position-relative z-1">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <p class="hero-eyebrow">New Collection 2025</p>
+        <h1 class="hero-title">Walk in<br/><span class="gold-text">Pure Luxury</span></h1>
+        <p class="hero-sub">Premium sneakers crafted for those who demand the extraordinary. Where fashion meets obsession.</p>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="collection.html" class="btn btn-gold btn-lg px-4">Explore Collection</a>
+          <a href="about.html" class="btn btn-outline-gold btn-lg px-4">Our Story</a>
+        </div>
+        <!-- Bootstrap Badge Components -->
+        <div class="mt-4 d-flex gap-2 flex-wrap">
+          <span class="badge badge-onyx"><i class="bi bi-shield-check me-1"></i>100% Authentic</span>
+          <span class="badge badge-onyx"><i class="bi bi-truck me-1"></i>Free Shipping</span>
+          <span class="badge badge-onyx"><i class="bi bi-arrow-repeat me-1"></i>30-Day Return</span>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center mt-5 mt-lg-0">
+        <div class="hero-image-wrapper">
+          <a href="products.html">
+            <img src="img/Banner.png" 
+                 alt="Featured Sneaker" class="hero-shoe img-fluid" id="heroShoe"/>
+          </a>
+          <div class="hero-glow"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<div class="marquee-strip py-2">
+  <div class="marquee-track">
+    <span>NEW ARRIVALS &nbsp;✦&nbsp; NIKE &nbsp;✦&nbsp; ADIDAS &nbsp;✦&nbsp; PUMA &nbsp;✦&nbsp; CONVERSE &nbsp;✦&nbsp; NEW BALANCE &nbsp;✦&nbsp; LIMITED EDITION &nbsp;✦&nbsp; EXCLUSIVE DROPS &nbsp;✦&nbsp;</span>
+    <span>NEW ARRIVALS &nbsp;✦&nbsp; NIKE &nbsp;✦&nbsp; ADIDAS &nbsp;✦&nbsp; PUMA &nbsp;✦&nbsp; CONVERSE &nbsp;✦&nbsp; NEW BALANCE &nbsp;✦&nbsp; LIMITED EDITION &nbsp;✦&nbsp; EXCLUSIVE DROPS &nbsp;✦&nbsp;</span>
+  </div>
+</div>
+
+<!-- FEATURED BRANDS -->
+<section class="brands-section py-5">
+  <div class="container">
+    <p class="section-eyebrow text-center">Our Partners</p>
+    <h2 class="section-title text-center mb-5">Featured <span class="gold-text">Brands</span></h2>
+    <!-- Bootstrap Cards -->
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="brand-card text-center p-3">
+          <img src="img/Logo Nike.png" alt="Nike" class="brand-logo-img"/>
+          <p class="brand-name mt-2">Nike</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="brand-card text-center p-3">
+          <img src="img/Logo Adidas.png" alt="Adidas" class="brand-logo-img"/>
+          <p class="brand-name mt-2">Adidas</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="brand-card text-center p-3">
+          <img src="img/Logo Converse.png" alt="Converse" class="brand-logo-img"/>
+          <p class="brand-name mt-2">Converse</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="brand-card text-center p-3">
+          <img src="img/Logo NB.png" alt="New Balance" class="brand-logo-img"/>
+          <p class="brand-name mt-2">New Balance</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="brand-card text-center p-3">
+          <img src="img/Logo Puma.png" alt="Puma" class="brand-logo-img"/>
+          <p class="brand-name mt-2">Puma</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products-section py-5">
+  <div class="container">
+    <p class="section-eyebrow text-center">Hand-Picked</p>
+    <h2 class="section-title text-center mb-2">Bestseller <span class="gold-text">Picks</span></h2>
+    <p class="section-subtitle text-center mb-5">Our most coveted silhouettes, curated for the discerning collector.</p>
+
+    <!-- SLIDER WRAPPER -->
+    <div class="product-slider-wrap position-relative">
+      <!-- Prev Button -->
+      <button class="slider-btn slider-btn-prev" id="sliderPrev" onclick="slideProducts(-1)">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+      <!-- Next Button -->
+      <button class="slider-btn slider-btn-next" id="sliderNext" onclick="slideProducts(1)">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+
+      <!-- Slider Track -->
+      <div class="product-slider" id="productSlider">
+
+        <!-- Card 1 - Nike -->
+        <div class="product-slide-item product-item" data-brand="Nike">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/Nike Men.jpg" alt="Nike Air Force 1 Black Metallic Gold" class="product-img"/>
+              </a>
+              <span class="badge badge-new">NEW</span>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="Nike Air Force 1 Black Metallic Gold" data-price="3200000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">Nike</p>
+              <h5 class="product-name">Air Force 1 Black Metallic Gold</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp. 3.200.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 - Adidas -->
+        <div class="product-slide-item product-item" data-brand="Adidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/Adidas Men.jpg" alt="Adidas SAMBA OG" class="product-img"/>
+              </a>
+              <span class="badge badge-hot">HOT</span>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="Adidas Samba OG" data-price="2200000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">Adidas</p>
+              <h5 class="product-name">Samba OG</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp. 2.200.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 - Converse -->
+        <div class="product-slide-item product-item" data-brand="Converse">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/Converse Men.jpg" alt="Converse Chuck 70 Canvas & Suede" class="product-img"/>
+              </a>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="Converse Chuck 70 Canvas & Suede" data-price="1499000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">Converse</p>
+              <h5 class="product-name">Chuck 70 Canvas & Suede</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp. 1.499.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 - New Balance -->
+        <div class="product-slide-item product-item" data-brand="nb">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/NB Women.png" alt="New Balance 1890 Unisex Sneakers Shoes - Yellow" class="product-img"/>
+              </a>
+              <span class="badge badge-exclusive">EXCL</span>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="New Balance 1890 Unisex Sneakers Shoes - Yellow" data-price="2899000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">New Balance</p>
+              <h5 class="product-name">1890 Unisex Sneakers Shoes - Yellow</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp. 2.899.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 - Puma -->
+        <div class="product-slide-item product-item" data-brand="puma">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/Puma Women.png" alt="Puma Speedcat Leather Sneakers Unisex" class="product-img"/>
+              </a>
+             <span class="badge badge-new">NEW</span>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="Puma Speedcat Leather Sneakers Unisex" data-price="1899000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">Puma</p>
+              <h5 class="product-name">Speedcat Leather Unisex</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp 1.899.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 - Nike -->
+        <div class="product-slide-item product-item" data-brand="Nike">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <a href="products.html">
+                <img src="img/Produk/Nike Men1.jpg" alt="Nike Air Jordan 1 Low SE" class="product-img"/>
+              </a>
+              <span class="badge badge-limited">LIMITED</span>
+              <div class="product-actions">
+                <button class="btn-action" title="Wishlist"><i class="bi bi-heart"></i></button>
+                <button class="btn-action add-cart" data-name="Nike Air Jordan 1 Low SE" data-price="2199000" title="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+            <div class="product-info p-3">
+              <p class="product-brand">Nike</p>
+              <h5 class="product-name">Air Jordan 1 Low SE</h5>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rp. 2.199.000</span>
+                <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end product-slider -->
+
+      <!-- Dots indicator -->
+      <div class="slider-dots" id="sliderDots"></div>
+
+    </div><!-- end product-slider-wrap -->
+
+    <div class="text-center mt-5">
+      <a href="products.html" class="btn btn-gold px-5">View All Products</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-section py-5 my-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="promo-card promo-left">
+          <div class="promo-content">
+            <span class="promo-tag">Limited Offer</span>
+            <h3>Men's<br/>Collection</h3>
+            <p>Up to <strong class="gold-text">40% OFF</strong><br/>selected styles</p>
+            <a href="collection.html" class="btn btn-outline-gold mt-3">Shop Men's</a>
+          </div>
+          <img src="img/Banner Men.jpg" alt="Men's Collection" class="promo-img"/>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="promo-card promo-right">
+          <div class="promo-content">
+            <span class="promo-tag">New Season</span>
+            <h3>Women's<br/>Collection</h3>
+            <p>Fresh arrivals<br/><strong class="gold-text">Spring 2025</strong></p>
+            <a href="collection.html" class="btn btn-outline-gold mt-3">Shop Women's</a>
+          </div>
+          <img src="img/Banner Women.jpg" alt="Women's Collection" class="promo-img"/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIO ELEMENT (hidden, controlled via navbar icon) -->
+<audio id="mainAudio" preload="none" loop>
+  <source src="The Verkkars - EZ4ENCE.mp3" type="audio/mpeg"/>
+  Your browser does not support the audio element.
+</audio>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section py-5 text-center">
+  <div class="container">
+    <p class="section-eyebrow">Don't Miss Out</p>
+    <h2 class="section-title mb-2">Flash Sale <span class="gold-text">Ends In</span></h2>
+    <p class="text-secondary mb-4">Dapatkan penawaran eksklusif sebelum kehabisan!</p>
+    <div class="countdown-grid justify-content-center d-flex gap-3 flex-wrap" id="countdown">
+      <div class="countdown-block"><span id="cd-hours" class="cd-num">00</span><span class="cd-label">Hours</span></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-block"><span id="cd-mins" class="cd-num">00</span><span class="cd-label">Minutes</span></div>
+      <div class="countdown-sep">:</div>
+      <div class="countdown-block"><span id="cd-secs" class="cd-num">00</span><span class="cd-label">Seconds</span></div>
+    </div>
+    <!-- Bootstrap Progress Bar -->
+    <div class="mt-4 px-md-5">
+      <p class="text-secondary small mb-1">Stock tersisa: <strong class="gold-text">47 pairs</strong> dari 100</p>
+      <div class="progress progress-onyx">
+        <div class="progress-bar progress-bar-gold" role="progressbar" style="width: 53%" aria-valuenow="53" aria-valuemin="0" aria-valuemax="100">53% Terjual</div>
+      </div>
+    </div>
+    <a href="products.html" class="btn btn-gold btn-lg mt-4 px-5">Grab the Deal</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section py-5">
+  <div class="container">
+    <p class="section-eyebrow text-center">What They Say</p>
+    <h2 class="section-title text-center mb-5">Customer <span class="gold-text">Reviews</span></h2>
+    <!-- Bootstrap Carousel (Component) -->
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="testimonial-card text-center p-4">
+                <img src="img/Avatar5.jpg" alt="Customer" class="testimonial-avatar mb-3"/>
+                <div class="star-rating justify-content-center d-flex gap-1 mb-3">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="testimonial-text">"Kualitas sneaker di Onyx benar-benar premium. Sepatu Puma yang saya beli terasa begitu otentik dan nyaman. Pelayanannya pun sangat cepat dan profesional!"</p>
+                <p class="testimonial-name gold-text mt-2">— Rizky Pratama, Jakarta</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="testimonial-card text-center p-4">
+                <img src="img/Avatar6.jpg" alt="Customer" class="testimonial-avatar mb-3"/>
+                <div class="star-rating justify-content-center d-flex gap-1 mb-3">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="testimonial-text">"Onyx Sneakers adalah destinasi belanja sneaker terbaik di Indonesia. Packaging-nya mewah, dan setiap pembelian terasa seperti pengalaman luxury tersendiri."</p>
+                <p class="testimonial-name gold-text mt-2">— Sari Dewi, Surabaya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="testimonial-card text-center p-4">
+                <img src="img/Avatar7.jpg" alt="Customer" class="testimonial-avatar mb-3"/>
+                <div class="star-rating justify-content-center d-flex gap-1 mb-3">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p class="testimonial-text">"Sudah 5x beli di sini dan selalu puas. Limited edition Nike Air Force 1 yang susah dicari di tempat lain, selalu tersedia di Onyx Sneakers. Highly recommended!"</p>
+                <p class="testimonial-name gold-text mt-2">— Andi Firmansyah, Bandung</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+      <div class="carousel-indicators carousel-indicators-onyx">
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section py-5">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="stat-card p-4">
+          <h3 class="stat-num gold-text" data-count="15000">0</h3>
+          <p class="stat-label">Happy Customers</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card p-4">
+          <h3 class="stat-num gold-text" data-count="500">0</h3>
+          <p class="stat-label">Sneaker Models</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card p-4">
+          <h3 class="stat-num gold-text" data-count="20">0</h3>
+          <p class="stat-label">Premium Brands</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-card p-4">
+          <h3 class="stat-num gold-text" data-count="7">0</h3>
+          <p class="stat-label">Years of Trust</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section py-5">
+  <div class="container">
+    <div class="newsletter-card p-5 text-center">
+      <p class="section-eyebrow">Stay Updated</p>
+      <h2 class="section-title mb-3">Join the <span class="gold-text">Inner Circle</span></h2>
+      <p class="text-secondary mb-4">Subscribe untuk mendapatkan notifikasi drop terbaru, penawaran eksklusif, dan akses early bird ke koleksi limited edition.</p>
+      <!-- Bootstrap Input Group (Component) -->
+      <div class="input-group newsletter-input-group mx-auto">
+        <input type="email" class="form-control" placeholder="Masukkan email kamu..." id="newsletterEmail"/>
+        <button class="btn btn-gold" type="button" onclick="subscribeNewsletter()">Subscribe</button>
+      </div>
+      <p class="mt-3 text-secondary small"><i class="bi bi-lock-fill me-1"></i>No spam, ever. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end offcanvas-dark" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>My Cart</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="mt-auto pt-3 border-top" style="border-color:rgba(201,168,76,0.15)!important">
+      <div class="d-flex justify-content-between mb-1">
+        <span class="text-secondary small">Subtotal</span>
+        <span class="gold-text fw-bold" id="cartTotal">Rp 0</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary small">Ongkir</span>
+        <span class="text-success small fw-bold">GRATIS</span>
+      </div>
+      <a href="checkout.html" id="cartCheckoutBtn" class="btn btn-gold w-100 mb-2" style="display:none">Checkout <i class="bi bi-arrow-right ms-2"></i></a>
+      <button id="cartClearBtn" class="btn btn-outline-secondary w-100 btn-sm" style="display:none">Kosongkan Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+  <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">Item added to cart!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<footer class="footer-section pt-5 pb-3 mt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand brand-logo mb-3 d-block" href="index.html">ONYX SNEAKERS</a>
+        <p class="text-secondary small">Toko sneakers premium Indonesia. Kami menghadirkan koleksi terbaik dari brand-brand ternama dunia dengan jaminan keaslian 100%.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="collection.html">Men's</a></li>
+          <li><a href="collection.html">Women's</a></li>
+          <li><a href="collection.html">Kids</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Info</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="article.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-telephone-fill gold-text me-2"></i>+62 21 5299 7799</li>
+          <li><i class="bi bi-envelope-fill gold-text me-2"></i>connect@onyxsneakers.id</li>
+          <li><i class="bi bi-clock-fill gold-text me-2"></i>Mon – Sat, 09.00 – 21.00 WIB</li>
+        </ul>
+        <div class="mt-3">
+          <p class="payment-we-accept">We Accept</p>
+          <div class="payment-row">
+            <span class="payment-cat-label">Cards</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Visa.png" alt="Visa" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Mastercard.png" alt="Mastercard" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">E-Wallet</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Gopay.png" alt="GoPay" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Dana.png" alt="DANA" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">Bank</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo BCA.png" alt="BCA" class="payment-icon"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="text-secondary small mb-0">© 2025 Onyx Sneakers. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary small me-3">Privacy Policy</a>
+        <a href="#" class="text-secondary small me-3">Terms of Service</a>
+        <a href="faq.html" class="text-secondary small">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!--Slider produk-->
+<script>
+      (function(){
+        var slider = document.getElementById('productSlider');
+        var dotsWrap = document.getElementById('sliderDots');
+        var items = slider.querySelectorAll('.product-slide-item');
+        var visibleCount = window.innerWidth >= 992 ? 4 : window.innerWidth >= 576 ? 2 : 1;
+        var currentIndex = 0;
+        var totalSlides = Math.ceil(items.length / visibleCount);
+        var isDragging = false, startX = 0, scrollStart = 0;
+
+        // Build dots
+        for (var i = 0; i < totalSlides; i++) {
+          var dot = document.createElement('button');
+          dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
+          dot.setAttribute('data-i', i);
+          dot.onclick = function(){ goTo(parseInt(this.getAttribute('data-i'))); };
+          dotsWrap.appendChild(dot);
+        }
+
+        function getItemWidth() {
+          return items[0] ? items[0].offsetWidth + 16 : 0;
+        }
+
+        function goTo(index) {
+          currentIndex = Math.max(0, Math.min(index, totalSlides - 1));
+          var offset = currentIndex * visibleCount * getItemWidth();
+          slider.scrollTo({ left: offset, behavior: 'smooth' });
+          dotsWrap.querySelectorAll('.slider-dot').forEach(function(d, i){
+            d.classList.toggle('active', i === currentIndex);
+          });
+        }
+
+        window.slideProducts = function(dir) { goTo(currentIndex + dir); };
+
+        // Drag to scroll
+        slider.addEventListener('mousedown', function(e){
+          isDragging = true; startX = e.pageX; scrollStart = slider.scrollLeft;
+          slider.style.cursor = 'grabbing';
+        });
+        document.addEventListener('mouseup', function(){
+          if(!isDragging) return;
+          isDragging = false; slider.style.cursor = 'grab';
+          var moved = scrollStart - slider.scrollLeft;
+          if(Math.abs(moved) > 60) slideProducts(moved > 0 ? 1 : -1);
+        });
+        slider.addEventListener('mousemove', function(e){
+          if(!isDragging) return;
+          slider.scrollLeft = scrollStart - (e.pageX - startX);
+        });
+
+        // Touch support
+        slider.addEventListener('touchstart', function(e){ startX = e.touches[0].pageX; scrollStart = slider.scrollLeft; }, {passive:true});
+        slider.addEventListener('touchend', function(e){
+          var moved = scrollStart - slider.scrollLeft;
+          if(Math.abs(moved) > 50) slideProducts(moved > 0 ? 1 : -1);
+        });
+
+        // Recalculate on resize
+        window.addEventListener('resize', function(){
+          visibleCount = window.innerWidth >= 992 ? 4 : window.innerWidth >= 576 ? 2 : 1;
+          totalSlides = Math.ceil(items.length / visibleCount);
+          currentIndex = 0;
+          slider.scrollLeft = 0;
+        });
+      })();
+    </script>
+<script src="main.js"></script>
+<script>
+  (function() {
+    var btn = document.getElementById('audioToggle');
+    var audio = document.getElementById('mainAudio');
+    var icon = document.getElementById('audioIcon');
+    if (!btn || !audio) return;
+
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      if (audio.paused) {
+        audio.play();
+        btn.classList.add('playing');
+        icon.className = 'bi bi-music-note-list fs-5';
+        btn.title = 'Pause Music';
+      } else {
+        audio.pause();
+        btn.classList.remove('playing');
+        icon.className = 'bi bi-music-note-beamed fs-5';
+        btn.title = 'Play Music';
+      }
+    });
+
+    audio.addEventListener('ended', function() {
+      btn.classList.remove('playing');
+      icon.className = 'bi bi-music-note-beamed fs-5';
+    });
+  })();
+</script>
+</body>
+</html>

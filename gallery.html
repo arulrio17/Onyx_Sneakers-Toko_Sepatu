@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery – Onyx Sneakers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+   <link rel="shortcut icon" type="image/icon" href="img/Logo.png" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top onyx-navbar">
+  <div class="container">
+   <a class="navbar-brand brand-logo" href="index.html">ONYX SNEAKERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="collection.html">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" href="article.html">Articles</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+        <li class="nav-item ms-lg-2"><a href="products.html" class="btn btn-gold btn-sm px-3">Shop Now</a></li>
+        <li class="nav-item"><a href="#" class="nav-link position-relative" id="cartIcon"><i class="bi bi-bag fs-5"></i><span class="badge bg-gold cart-badge" id="cartCount">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container position-relative z-1">
+    <p class="section-eyebrow">Sneaker Showcase</p>
+    <h1 class="section-title">Our <span class="gold-text">Gallery</span></h1>
+    <nav aria-label="breadcrumb" class="mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Gallery</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<section class="py-5">
+  <div class="container">
+    <!-- Filter Buttons -->
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-5">
+      <button class="gallery-filter-btn active" data-gfilter="all" onclick="filterGallery(this, 'all')">All</button>
+      <button class="gallery-filter-btn" data-gfilter="nike" onclick="filterGallery(this, 'nike')">Nike</button>
+      <button class="gallery-filter-btn" data-gfilter="adidas" onclick="filterGallery(this, 'adidas')">Adidas</button>
+      <button class="gallery-filter-btn" data-gfilter="converse" onclick="filterGallery(this, 'converse')">Converse</button>
+      <button class="gallery-filter-btn" data-gfilter="nb" onclick="filterGallery(this, 'nb')">New Balance</button>
+      <button class="gallery-filter-btn" data-gfilter="puma" onclick="filterGallery(this, 'puma')">Puma</button>
+    </div>
+
+    <!-- Masonry Gallery -->
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-gcat="nike">
+        <a href="#" onclick="openLightbox('img/Produk/Nike Men.jpg','Nike Air Force 1 Black Metallic Gold');return false;">
+          <img src="img/Produk/Nike Men.jpg" alt="Nike Air Force 1 Black Metallic Gold"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Nike Air Force 1 Black Metallic Gold</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="nike">
+        <a href="#" onclick="openLightbox('img/Produk/Nike Men1.jpg','Nike Air Jordan 1 Low SE');return false;">
+          <img src="img/Produk/Nike Men1.jpg" alt="Nike Air Jordan 1 Low SE"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Nike Air Jordan 1 Low SE</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="nike">
+        <a href="#" onclick="openLightbox('img/Produk/Nike Women1.png','Nike G.T. Cut 4 Kay Yow EP');return false;">
+          <img src="img/Produk/Nike Women1.png" alt="Nike G.T. Cut 4 Kay Yow EP"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Nike G.T. Cut 4 Kay Yow EP</span></div>
+      </div>
+       <div class="gallery-item" data-gcat="nike">
+        <a href="#" onclick="openLightbox('img/Produk/Nike Kids.jpg','Nike Kids V5 RNR');return false;">
+          <img src="img/Produk/Nike Kids.jpg" alt="Nike Kids V5 RNR"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Nike Kids V5 RNR</span></div>
+      </div>
+       <div class="gallery-item" data-gcat="nike">
+        <a href="#" onclick="openLightbox('img/Produk/Nike Kids1.jpg','Nike Kids Court Borough Low Recraft');return false;">
+          <img src="img/Produk/Nike Kids1.jpg" alt="Nike Kids Court Borough Low Recraft"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Nike Kids Court Borough Low Recraft</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="adidas">
+        <a href="#" onclick="openLightbox('img/Produk/Adidas Men.jpg','Adidas Samba OG');return false;">
+          <img src="img/Produk/Adidas Men.jpg" alt="Adidas Samba OG"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Adidas Samba OG</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="adidas">
+        <a href="#" onclick="openLightbox('img/Produk/Adidas Men1.jpg','Adidas Italia 70s');return false;">
+          <img src="img/Produk/Adidas Men1.jpg" alt="Adidas Italia 70s"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Adidas Italia 70s</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="adidas">
+        <a href="#" onclick="openLightbox('img/Produk/Adidas Men1.jpg','Adidas SL 72 OG');return false;">
+          <img src="img/Produk/Adidas Women.png" alt="Adidas Italia 70s"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Adidas SL 72 OG</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="converse">
+        <a href="#" onclick="openLightbox('img/Produk/Converse Men.jpg','Converse Chuck 70 Canvas & Suede');return false;">
+          <img src="img/Produk/Converse Men.jpg" alt="Converse Chuck 70 Canvas & Suede"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Converse Chuck 70 Canvas & Suede</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="converse">
+        <a href="#" onclick="openLightbox('img/Produk/Converse Women.jpg','Converse Chuck Taylor All Star Lift Double Stack');return false;">
+          <img src="img/Produk/Converse Women.jpg" alt="Converse Chuck Taylor All Star Lift Double Stack"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Converse Chuck Taylor All Star Lift Double Stack</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="converse">
+        <a href="#" onclick="openLightbox('img/Produk/Converse Women1.jpg','Converse Wave Motion Trainer');return false;">
+          <img src="img/Produk/Converse Women1.jpg" alt="Converse Wave Motion Trainer"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Converse Wave Motion Trainer</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="nb">
+        <a href="#" onclick="openLightbox('img/Produk/NB Men.png','New Balance 1906 Men Sneakers Shoes - Black');return false;">
+          <img src="img/Produk/NB Men.png" alt="New Balance 1906 Men Sneakers Shoes - Black"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">New Balance 1906 Men Sneakers Shoes - Black</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="nb">
+        <a href="#" onclick="openLightbox('img/Produk/NB Women.png','New Balance 1890 Unisex Sneakers - Yellow');return false;">
+          <img src="img/Produk/NB Women.png" alt="New Balance 1890 Unisex Sneakers - Yellow"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">New Balance 1890 Unisex Sneakers - Yellow</span></div>
+      </div>
+       <div class="gallery-item" data-gcat="nb">
+        <a href="#" onclick="openLightbox('img/Produk/NB Kids.jpg','New Balance Kids Infant Sneakers Shoes - Purple');return false;">
+          <img src="img/Produk/NB Kids.jpg" alt="New Balance Kids Infant Sneakers Shoes - Purple"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">New Balance Kids Infant Sneakers Shoes - Purple</span></div>
+      </div>
+       <div class="gallery-item" data-gcat="puma">
+        <a href="#" onclick="openLightbox('img/Produk/Puma Men.jpg','Puma Majesty Sneakers Unisex');return false;">
+          <img src="img/Produk/Puma Men.jpg" alt="Puma Majesty Sneakers Unisex"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Puma Majesty Sneakers Unisex</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="puma">
+        <a href="#" onclick="openLightbox('img/Produk/Puma Women.png','Puma Speedcat Leather Unisex');return false;">
+          <img src="img/Produk/Puma Women.png" alt="Puma Speedcat Leather Unisex"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Puma Speedcat Leather Unisex</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="puma">
+        <a href="#" onclick="openLightbox('img/Produk/Puma Women1.png','Puma Cilia Mode');return false;">
+          <img src="img/Produk/Puma Women1.jpg" alt="Puma Cilia Mode"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Puma Cilia Mode</span></div>
+      </div>
+      <div class="gallery-item" data-gcat="puma">
+        <a href="#" onclick="openLightbox('img/Produk/Puma Kids.jpg','Puma Kids Anzarun Lite Kids');return false;">
+          <img src="img/Produk/Puma Kids.jpg" alt="Puma Kids Anzarun Lite Kids"/>
+        </a>
+        <div class="gallery-overlay"><span style="color:var(--gold);font-family:'Rajdhani',sans-serif;font-weight:700">Puma Kids Anzarun Lite Kids</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()"><i class="bi bi-x-lg"></i></button>
+  <img src="" alt="" class="lightbox-img" id="lightboxImg" onclick="event.stopPropagation()"/>
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9998">
+  <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">Done!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- CART OFFCANVAS -->
+<div class="offcanvas offcanvas-end offcanvas-dark" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>My Cart</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="mt-auto pt-3 border-top" style="border-color:rgba(201,168,76,0.15)!important">
+      <div class="d-flex justify-content-between mb-1">
+        <span class="text-secondary small">Subtotal</span>
+        <span class="gold-text fw-bold" id="cartTotal">Rp 0</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary small">Ongkir</span>
+        <span class="text-success small fw-bold">GRATIS</span>
+      </div>
+      <a href="checkout.html" id="cartCheckoutBtn" class="btn btn-gold w-100 mb-2" style="display:none">Checkout <i class="bi bi-arrow-right ms-2"></i></a>
+      <button id="cartClearBtn" class="btn btn-outline-secondary w-100 btn-sm" style="display:none">Kosongkan Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-section pt-5 pb-3 mt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand brand-logo mb-3 d-block" href="index.html">ONYX SNEAKERS</a>
+        <p class="text-secondary small">Toko sneakers premium Indonesia. Kami menghadirkan koleksi terbaik dari brand-brand ternama dunia dengan jaminan keaslian 100%.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="collection.html">Men's</a></li>
+          <li><a href="collection.html">Women's</a></li>
+          <li><a href="collection.html">Kids</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <h6 class="footer-heading">Info</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="article.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-telephone-fill gold-text me-2"></i>+62 21 5299 7799</li>
+          <li><i class="bi bi-envelope-fill gold-text me-2"></i>connect@onyxsneakers.id</li>
+          <li><i class="bi bi-clock-fill gold-text me-2"></i>Mon – Sat, 09.00 – 21.00 WIB</li>
+        </ul>
+        <div class="mt-3">
+          <p class="payment-we-accept">We Accept</p>
+          <div class="payment-row">
+            <span class="payment-cat-label">Cards</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Visa.png" alt="Visa" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Mastercard.png" alt="Mastercard" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">E-Wallet</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo Gopay.png" alt="GoPay" class="payment-icon"/></div>
+              <div class="payment-icon-wrap"><img src="img/Logo Dana.png" alt="DANA" class="payment-icon"/></div>
+            </div>
+          </div>
+          <div class="payment-row">
+            <span class="payment-cat-label">Bank</span>
+            <div class="payment-divider-v"></div>
+            <div class="d-flex align-items-center gap-2">
+              <div class="payment-icon-wrap"><img src="img/Logo BCA.png" alt="BCA" class="payment-icon"/></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4"/>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <p class="text-secondary small mb-0">© 2025 Onyx Sneakers. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary small me-3">Privacy Policy</a>
+        <a href="#" class="text-secondary small me-3">Terms of Service</a>
+        <a href="faq.html" class="text-secondary small">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+<script>
+function openLightbox(src, caption) {
+  document.getElementById('lightboxImg').src = src;
+  document.getElementById('lightboxCaption').textContent = caption;
+  document.getElementById('lightbox').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('active');
+  document.body.style.overflow = '';
+}
+function filterGallery(btn, cat) {
+  document.querySelectorAll('.gallery-filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    if (cat === 'all' || item.dataset.gcat === cat) {
+      item.style.display = '';
+      item.style.animation = 'fadeIn 0.4s ease both';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+</body>
+</html>
